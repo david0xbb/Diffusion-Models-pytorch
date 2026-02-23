@@ -1,0 +1,7 @@
+models/
+results/
+runs/
+*.pt
+__pycache__/
+data/
+*.tar.gz*
